@@ -1,0 +1,19 @@
+Given a string s, slice it so that the output is a substring containing the entire string s except the first and last characters.
+
+Examples:
+
+Input: s = "Hello"
+Output: ell
+Explanation: The first and last character are ignored.
+Input: s = "World"
+Output: orl
+Explanation: The first and last characters are ignored.
+
+//Code:
+
+class Solution {
+  public String sliceString(String s) {
+    // code here
+    return s.substring(1, s.length() - 1);
+  }
+}
